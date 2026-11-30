@@ -4,7 +4,8 @@
   "description": "[![hexlet-check](https://github.com/Navi20220/ai-automation-project-439/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/Navi20220/ai-automation-project-439/actions)",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint ."
   },
   "keywords": [],
   "author": "",
@@ -15,5 +16,10 @@
   },
   "dependencies": {
     "commander": "^15.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0"
   }
 }
