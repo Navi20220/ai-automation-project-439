@@ -1,5 +1,11 @@
-const files = ({ directory, out }) => {
-  console.log(`Команда files, папка ${directory}, результат в ${out}`);
+import { getFiles } from './directory.js';
+
+const countFiles = (files) => files.length;
+
+const runFiles = ({ directory }) => {
+  const files = getFiles(directory);
+
+  console.log(`Файлов найдено: ${countFiles(files)}`);
 };
 
-export default files;
+export default runFiles;
